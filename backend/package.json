@@ -1,0 +1,25 @@
+{
+  "name": "examsathi-ai-backend",
+  "version": "1.0.0",
+  "description": "Express backend for FocusWell AI mental wellness tracker",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@google/genai": "^1.9.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.5.2",
+    "helmet": "^8.2.0",
+    "morgan": "^1.11.0"
+  },
+  "devDependencies": {
+    "node-mocks-http": "^1.17.2",
+    "nodemon": "^3.1.9"
+  }
+}
